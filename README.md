@@ -2,7 +2,7 @@
 <div align="center">
 
 <!-- ═══════════════════ HERO ANIMATION ═══════════════════ -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&custom_color_list=00FF66,00F2FE,ff0055&height=230&section=header&text=ANKUSH%20KUMAR&fontSize=46&fontAlignY=34&desc=%F0%9F%94%90%20Ethical%20Hacker%20%7C%20%F0%9F%9B%A1%EF%B8%8F%20Cyber%20Security%20Researcher%20%7C%20%E2%9A%99%EF%B8%8F%20Security%20Tool%20Developer&descFontSize=18&descAlignY=58&fontColor=ffffff&animation=fadeIn" width="100%" alt="Ankush Kumar - Ethical Hacker"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&custom_color_list=00FF66,00F2FE,ff0055&height=230&section=header&text=ANKUSH%20KUMAR&fontSize=46&fontAlignY=34&desc=%F0%9F%94%90%20Ethical%20Hacker%20%7C%20%F0%9F%9B%A1%EF%B8%8F%20Cyber%20Security%20Researcher%20%7C%20%E2%9A%99%EF%B8%8F%20Security%20Tool%20Developer&descFontSize=18&descAlignY=58&fontColor=ffffff&animation=fadeIn" width="100%" alt="Anonymous Cyber - Ethical Hacker"/>
 
 <!-- ═══════════════════ TYPING ANIMATION ═══════════════════ -->
 <a href="https://github.com/ahirankush771">
